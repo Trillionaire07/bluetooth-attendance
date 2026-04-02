@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bluetooth icon centered in adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L54,50.17 L46.83,43 L44,45.83 L53.17,55 L44,64.17 L46.83,67 L54,59.83 L54,80 L56,80 L66.17,69.83 L57.83,61.5 L64.17,55 L57.83,48.5 L66.17,38.17 L56,28 L54,30 Z M56,36.83 L60.33,41.17 L56,45.5 L56,36.83 Z M56,64.5 L60.33,68.83 L56,73.17 L56,64.5 Z" />
+</vector>

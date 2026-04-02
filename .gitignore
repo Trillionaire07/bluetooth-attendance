@@ -34,3 +34,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE
+.idea/
+.claude/
+
+# Faculty App
+faculty_app/.env
+faculty_app/build/
+faculty_app/dist/
+faculty_app/__pycache__/
+faculty_app/**/__pycache__/
+*.spec
+
+# Student Android App
+student_app/.gradle/
+student_app/build/
+student_app/app/build/
+student_app/local.properties
+student_app/.idea/
+
+# Apps folder (built binaries)
+Apps/
+
+# PDF plan
+generate_plan_pdf.py
